@@ -40,7 +40,7 @@ class DebugTwigEnvironmentWrapper extends TwigEnvironment {
    * @param array $options
    *   The options for the Twig environment.
    */
-  public function __construct(LoggerChannelFactoryInterface $logger_factory, $root, CacheBackendInterface $cache, $twig_extension_hash, StateInterface $state, \Twig_LoaderInterface $loader = NULL, array $options = []) {
+  public function __construct(LoggerChannelFactoryInterface $logger_factory, $root, CacheBackendInterface $cache, $twig_extension_hash, StateInterface $state, ?\Twig\Loader\LoaderInterface $loader = NULL, array $options = []) {
     parent::__construct($root, $cache, $twig_extension_hash, $state, $loader, $options);
     $this->logger = $logger_factory->get('flush_trace');
   }

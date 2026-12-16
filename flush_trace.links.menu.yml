@@ -1,6 +1,6 @@
 flush_trace.settings:
-  title: 'Flush Trace Configuration'
-  parent: system.logging_settings
-  description: 'Specify backtrace depth for cache flush tracing.'
+  title: 'Flush trace'
+  parent: system.admin_config_development
+  description: 'Backtrace depth for cache flush and Twig invalidate logging.'
   route_name: flush_trace.settings
-  weight: 99
+  weight: -14
